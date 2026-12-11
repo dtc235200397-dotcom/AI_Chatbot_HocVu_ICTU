@@ -1,0 +1,38 @@
+
+# Environment variables - protect API keys
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model cache and temporary files
+.cache/
+huggingface/
+*.log
+
+# Large generated files
+*.npy
+*.npz
+
+# Original source documents
+data/raw/
+
+# Processed data - keep local until sharing permission is confirmed
+data/processed/
